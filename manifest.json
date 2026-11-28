@@ -193,6 +193,9 @@
       ]
     }
   },
+  "file_acls": {
+    "read": "rows"
+  },
   "file_columns": {
     "message_files": { "columns": ["file_id", "thumb_file_id"] }
   },
